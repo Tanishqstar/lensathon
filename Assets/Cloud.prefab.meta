@@ -1,0 +1,141 @@
+- !<AssetImportMetadata/b5c67cf7-1dc8-49dc-bbdd-b813ad5a05e7>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> a464b508-1cb8-47fb-8da3-98e97632919d
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> a464b508-1cb8-47fb-8da3-98e97632919d
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    ObjectPrefab: !<own> 3d9ff07a-b2ec-48d6-89c3-ee013eacfcdf
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<RenderMeshVisual/1aecfcbe-994e-4d7a-438f-1bf33a9c0d57>
+  PrefabRemaps:
+    []
+  Name: model
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b4027688-6f96-4d04-87b5-3ea5ae9fe2a3
+  Mesh: !<reference> ed432a75-f410-4b09-a7a3-519500e015ce
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/1c212981-9847-4765-425a-a65abf479e7c>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4d99745f-7287-4f36-4fd7-b04da396324b
+  Components:
+    []
+- !<ObjectPrefabAssetData/3d9ff07a-b2ec-48d6-89c3-ee013eacfcdf>
+  Prototype: !<ObjectOwner/f609ecc5-8400-4fbb-a22f-12825873d44f>
+    PackagePath: ""
+    objects:
+      - !<own> cf592d05-080f-4616-719c-b363fe555be9
+- !<SceneObject/4d99745f-7287-4f36-4fd7-b04da396324b>
+  PrefabRemaps:
+    []
+  Name: model
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: -90.000023, y: 0.000000, z: -180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 1aecfcbe-994e-4d7a-438f-1bf33a9c0d57
+- !<SceneObject/b6849aff-0995-4eb8-6437-238045e052ce>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1c212981-9847-4765-425a-a65abf479e7c
+  Components:
+    []
+- !<ScriptComponent/c2e0b40d-c030-4b20-564b-947fb07c799f>
+  PrefabRemaps:
+    []
+  Name: CloudLogic
+  Enabled: true
+  ScriptAsset: !<reference> 2184f50e-3db1-4c82-b1bc-4d139fad5b2d
+  ScriptInputsDefault:
+    speed: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      speed: 1.500000
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/cf592d05-080f-4616-719c-b363fe555be9>
+  PrefabRemaps:
+    []
+  Name: Cloud
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 100.992279, z: -528.126648}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b6849aff-0995-4eb8-6437-238045e052ce
+  Components:
+    - !<own> c2e0b40d-c030-4b20-564b-947fb07c799f
+    - !<own> d58672ca-b60a-4d92-791b-a2f148dcafe3
+- !<BodyComponent/d58672ca-b60a-4d92-791b-a2f148dcafe3>
+  PrefabRemaps:
+    []
+  Name: Physics Body
+  Enabled: true
+  Shape: !<Box>
+    FitVisual: true
+    Size: {x: 15.000000, y: 15.000000, z: 15.000000}
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: false
+  ShowCollider: false
+  Dynamic: true
+  BodySetting: Density
+  BodySettingValue: 1.000000
+  Damping: 0.000000
+  AngularDamping: 0.000000

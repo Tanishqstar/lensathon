@@ -1,0 +1,46 @@
+- !<AssetImportMetadata/464162d3-aa16-4bf7-917a-206e5b0885cc>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 44fa30ed-8d6b-452e-82f8-cfb78a2b1d80
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 44fa30ed-8d6b-452e-82f8-cfb78a2b1d80
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 609087ff-1a60-4228-8555-05570447da69
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/609087ff-1a60-4228-8555-05570447da69>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 77909a17-1760-42be-a011-9588c5ca259a
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cloudPrefab: false
+    spawnRadius: false
+    spawnTimer: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cloudPrefab: !<reference.ObjectPrefab> ad9ba67b-aa82-4009-ac1c-25b105cb0d82
+      spawnRadius: !<float> 200.000000
+      spawnTimer: !<float> 3.000000
+  ScriptTypes:
+    -
+      {}

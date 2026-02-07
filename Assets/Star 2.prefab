@@ -1,0 +1,132 @@
+- !<ObjectPrefab/ccb0320f-d497-4f7c-b69f-7880e41a6340>
+  PackagePath: ""
+  objects:
+    - !<own> 1387df0b-a4f6-4422-a096-7857bc78ebdd
+  LazyLoading: false
+  RetainAssets: true
+- !<SceneObject/1387df0b-a4f6-4422-a096-7857bc78ebdd>
+  PrefabRemaps:
+    - 1387df0b-a4f6-4422-a096-7857bc78ebdd: 1387df0b-a4f6-4422-5f69-87a843871422
+    - 3f99971f-c499-47b4-866c-5ede891d4a6e: 3f99971f-c499-47b4-7993-a12176e2b591
+    - 4430cf3d-ab6e-43fb-b1b5-69431a957359: 4430cf3d-ab6e-43fb-4e4a-96bce56a8ca6
+    - 4feb9dab-532b-4cc8-ac48-e3de94001a2a: 4feb9dab-532b-4cc8-53b7-1c216bffe5d5
+    - 6e208971-5557-459c-b3e8-a31b78c0c37a: 6e208971-5557-459c-4c17-5ce4873f3c85
+    - 90baed2c-1244-431c-b9ed-bf21e0d58b27: 90baed2c-1244-431c-4612-40de1f2a74d8
+    - 9755c276-21a4-408b-a422-66b2d447d1be: 9755c276-21a4-408b-5bdd-994d2bb82e41
+  Name: Star
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -200.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 7.000000, y: 7.000000, z: 7.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9755c276-21a4-408b-a422-66b2d447d1be
+  Components:
+    - !<own> 4feb9dab-532b-4cc8-ac48-e3de94001a2a
+    - !<own> 6e208971-5557-459c-b3e8-a31b78c0c37a
+- !<SceneObject/3f99971f-c499-47b4-866c-5ede891d4a6e>
+  PrefabRemaps:
+    []
+  Name: model
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 90.000023, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 90baed2c-1244-431c-b9ed-bf21e0d58b27
+- !<SceneObject/4430cf3d-ab6e-43fb-b1b5-69431a957359>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3f99971f-c499-47b4-866c-5ede891d4a6e
+  Components:
+    []
+- !<BodyComponent/4feb9dab-532b-4cc8-ac48-e3de94001a2a>
+  PrefabRemaps:
+    []
+  Name: Physics Body
+  Enabled: false
+  Shape: !<Sphere>
+    FitVisual: true
+    Radius: 6.000000
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: false
+  ShowCollider: false
+  Dynamic: true
+  BodySetting: Density
+  BodySettingValue: 1.000000
+  Damping: 0.000000
+  AngularDamping: 0.000000
+- !<ScriptComponent/6e208971-5557-459c-b3e8-a31b78c0c37a>
+  PrefabRemaps:
+    []
+  Name: StarCollision
+  Enabled: true
+  ScriptAsset: !<reference> eccc0e0a-25b8-4ffd-98ec-f6716d93c0d0
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      hitMaterial: !<reference.Material> b4027688-6f96-4d04-87b5-3ea5ae9fe2a3
+  ScriptTypes:
+    "":
+      {}
+- !<RenderMeshVisual/90baed2c-1244-431c-b9ed-bf21e0d58b27>
+  PrefabRemaps:
+    []
+  Name: model
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 22c710b2-38ad-4e13-92ad-20770301fa48
+  Mesh: !<reference> ec51b08e-f6e1-4677-a481-8bd5ce22d231
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/9755c276-21a4-408b-a422-66b2d447d1be>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4430cf3d-ab6e-43fb-b1b5-69431a957359
+  Components:
+    []

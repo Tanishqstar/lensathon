@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    1adab659-2ce0-4e4c-affd-1329e9ac4645: 8b3839ae-f045-f97d-39bd-30dcfc1f46fc/d28e3a7429adad4419d12be0c83d5551/Data/hand_color_mask.png
+  Assets:
+    - !<FileTexture/1adab659-2ce0-4e4c-affd-1329e9ac4645>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 256
+        Height: 256
+  SourceHash: d28e3a7429adad4419d12be0c83d5551
+  FileHash: 6fd631b30ee2f55b9e7ba884cdbbd0be
+  NativePackageItems:
+    []

@@ -1,0 +1,61 @@
+- !<AssetImportMetadata/f4481493-c658-48ea-b64b-8cad6e18431f>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 1149f625-6220-4083-b50d-dd1826ccf7fe
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 1149f625-6220-4083-b50d-dd1826ccf7fe
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 8a77513c-c1ec-46bf-b56b-bd4869dd8ff0
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/8a77513c-c1ec-46bf-b56b-bd4869dd8ff0>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: ad986a44-5e16-4f07-9b7b-47a5f82cc186
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    camera: false
+    cooldown: false
+    debugMode: false
+    fingerTips: false
+    fistThreshold: false
+    openThreshold: false
+    prefabToSpawn: false
+    throwForce: false
+    upwardArc: false
+    wrist: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - prefabToSpawn: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      camera: !<reference.Camera> 00000000-0000-0000-0000-000000000000
+      throwForce: !<float> 2000.000000
+      upwardArc: 0.200000
+      cooldown: 0.500000
+      wrist: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      fingerTips: !<reference.SceneObject[]>
+        []
+      fistThreshold: !<float> 8.000000
+      openThreshold: !<float> 12.000000
+      debugMode: true
+  ScriptTypes:
+    -
+      {}

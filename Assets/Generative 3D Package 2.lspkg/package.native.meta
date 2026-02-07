@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/0e74386e-86bb-2e9d-3f2b-baf54f857c9d>
+  ImportedAssetIds:
+    NativePackageDescriptor: !<reference> 70481ade-7bf4-425e-ba30-7e21eebd2d9e
+  ImporterName: NativePackageDescriptorImporter
+  PrimaryAsset: !<reference> 70481ade-7bf4-425e-ba30-7e21eebd2d9e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

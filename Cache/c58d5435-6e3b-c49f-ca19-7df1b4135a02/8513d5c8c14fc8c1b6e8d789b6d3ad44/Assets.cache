@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    d8d0955b-c4e0-4792-a8d7-1449af682ba9: c58d5435-6e3b-c49f-ca19-7df1b4135a02/8513d5c8c14fc8c1b6e8d789b6d3ad44/Data/hand_mask.jpg
+  Assets:
+    - !<FileTexture/d8d0955b-c4e0-4792-a8d7-1449af682ba9>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 512
+        Height: 512
+  SourceHash: 8513d5c8c14fc8c1b6e8d789b6d3ad44
+  FileHash: 5d1768d5fa7277c24c220b5e7b1ee643
+  NativePackageItems:
+    []
